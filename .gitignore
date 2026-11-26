@@ -1,0 +1,17 @@
+# Maven build output
+target/
+
+# Java binaries and packages
+*.class
+*.jar
+*.war
+*.zip
+
+# IDE settings
+.idea/
+*.iml
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
